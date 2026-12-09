@@ -1,3 +1,5 @@
+> **Moved.** This project now lives in [`hardening-labs/strata`](https://github.com/Unskilled0ne/hardening-labs/tree/main/strata) with its full history. This repository is archived.
+
 # strata
 
 **SBOM diff, vulnerability delta, and VEX — proving in CI that a dependency bump removed a real CVE and that a VEX statement is honoured.**
